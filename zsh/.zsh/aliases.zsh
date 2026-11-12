@@ -12,6 +12,7 @@ alias lr="ls -R"
 alias la="ls -a"
 alias ll="ls -l"
 alias lt="ls -lt"
+alias tree="ls --tree"
 
 # Git
 alias lg=lazygit
