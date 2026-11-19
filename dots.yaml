@@ -18,13 +18,14 @@ cbin:
   stow: true
 fd:
   stow: true
-sqlit:
-  stow: true
 tmux:
   stow: true
 utils:
   stow: true
 # custom configs
+sqlit:
+  source: ./sqlit/settings.json
+  destination: ~/.config/sqlit/settings.json
 kitty:
   source: ./kitty/kitty.conf
   destination: ~/.config/kitty/kitty.conf
