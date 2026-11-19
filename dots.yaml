@@ -18,23 +18,32 @@ cbin:
   stow: true
 fd:
   stow: true
-kitty:
-  source: ./kitty/kitty.conf
-  destination: ~/.config/kitty/kitty.conf
-lazygit:
-  stow: true
-rofi:
-  source: ./rofi/application.rasi
-  destination: ~/.config/rofi/application.rasi
 sqlit:
   stow: true
 tmux:
   stow: true
 utils:
   stow: true
-yazi:
-  stow: true
 # custom configs
+kitty:
+  source: ./kitty/kitty.conf
+  destination: ~/.config/kitty/kitty.conf
+rofi:
+  source: ./rofi/application.rasi
+  destination: ~/.config/rofi/application.rasi
+yazi:
+  init.lua:
+    source: ./yazi/init.lua
+    destination: ~/.config/yazi/init.lua
+  keymap.toml:
+    source: ./yazi/keymap.toml
+    destination: ~/.config/yazi/keymap.toml
+  package.toml:
+    source: ./yazi/package.toml
+    destination: ~/.config/yazi/package.toml
+  plugins:
+    source: ./yazi/plugins/
+    destination: ~/.config/yazi/plugins/
 direnv:
   source: ./direnv/
   destination: ~/.config/direnv
