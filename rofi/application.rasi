@@ -5,40 +5,13 @@
  */
 
 configuration {
-    icon-theme: "oomox-TokyoNight-Moon";
+    icon-theme: "matugen";
     font: "JetBrainsMono Nerd Font Propo 11";
 }
 
+@import "matugen-colors.rasi"
+
 * {
-    /* Base: barely tinted black, like the notch */
-    surface:                   #0e0f16;
-
-    /* Surface ladder (Low < normal < High < Highest) */
-    surface-container-low:     #151620;
-    surface-container:         #1b1d29;
-    surface-container-high:    #252838;
-    surface-container-highest: #303348;
-
-    /* primary: selected and active */
-    primary:                   #7aa2f7;
-    primary-fg:                #0c1230;
-    primary-container:         #33427a;
-    primary-container-fg:      #dfe6ff;
-
-    /* tertiary: ambient / active entries */
-    tertiary:                  #9ece6a;
-    tertiary-container:        #2c3f22;
-    tertiary-container-fg:     #dff2cc;
-
-    /* error: urgent */
-    error:                     #f7768e;
-    error-fg:                  #3a0714;
-
-    /* Text */
-    on-surface:                #dde3fa;
-    on-surface-variant:        #9aa5ce;
-    outline-variant:           #3b4261;
-
     background-color: transparent;
     text-color:       @on-surface;
 }

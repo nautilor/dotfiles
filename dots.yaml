@@ -19,11 +19,13 @@ cbin:
 fd:
   stow: true
 kitty:
-  stow: true
+  source: ./kitty/kitty.conf
+  destination: ~/.config/kitty/kitty.conf
 lazygit:
   stow: true
 rofi:
-  stow: true
+  source: ./rofi/application.rasi
+  destination: ~/.config/rofi/application.rasi
 sqlit:
   stow: true
 tmux:
