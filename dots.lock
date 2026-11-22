@@ -2,11 +2,11 @@
 "quickshell":
     remote: "github:nautilor/quickshell-notch"
     url: "https://github.com/nautilor/quickshell-notch.git"
-    commit: "b577a4d6aa7e222bb740bccd5173ec7920d62bb9"
+    commit: "bfb3b2f1f43c2f31c92ab83e5b7c01bddba42b2c"
 "nvim":
     remote: "github:nautilor/nvim"
     url: "https://github.com/nautilor/nvim.git"
-    commit: "ea20622954d892c5f52d890c917c754bb26be62e"
+    commit: "975fbf5ec9c5927746fb701c426c350ee6985080"
 "zathura":
     remote: "github:nautilor/zathurarc"
     url: "https://github.com/nautilor/zathurarc.git"
