@@ -3,14 +3,8 @@ quickshell:
   remote: github:nautilor/quickshell-notch
 nvim:
   remote: github:nautilor/nvim
-zathura:
-  remote: github:nautilor/zathurarc
 ideavim:
   remote: github:nautilor/ideavim
-lazypass:
-  remote: github:nautilor/lazypass-themes
-  source: ./themes/onedark.yml
-  destination: ~/.config/lazypass/themes/config.yml
 # stow configs
 hypr:
   stow: true
@@ -23,9 +17,6 @@ tmux:
 utils:
   stow: true
 # custom configs
-sqlit:
-  source: ./sqlit/settings.json
-  destination: ~/.config/sqlit/settings.json
 kitty:
   source: ./kitty/kitty.conf
   destination: ~/.config/kitty/kitty.conf

@@ -2,20 +2,12 @@
 "quickshell":
     remote: "github:nautilor/quickshell-notch"
     url: "https://github.com/nautilor/quickshell-notch.git"
-    commit: "bfb3b2f1f43c2f31c92ab83e5b7c01bddba42b2c"
+    commit: "93300d4c614c513321832506668dd6319b2593a4"
 "nvim":
     remote: "github:nautilor/nvim"
     url: "https://github.com/nautilor/nvim.git"
-    commit: "975fbf5ec9c5927746fb701c426c350ee6985080"
-"zathura":
-    remote: "github:nautilor/zathurarc"
-    url: "https://github.com/nautilor/zathurarc.git"
-    commit: "fd2513c4193c8ea62845f4880b3381438573013f"
+    commit: "252cc4e0f9e9cdbc616d9ec25ae457822ab45df7"
 "ideavim":
     remote: "github:nautilor/ideavim"
     url: "https://github.com/nautilor/ideavim.git"
     commit: "2a0e42c922d6a9c2ede84248c37ecd21ace2a1b0"
-"lazypass":
-    remote: "github:nautilor/lazypass-themes"
-    url: "https://github.com/nautilor/lazypass-themes.git"
-    commit: "117683b62fd46c10551bdcb8eb9146271aabc21a"
