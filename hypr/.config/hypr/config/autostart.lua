@@ -7,7 +7,7 @@ local services        = {
 	"$POLKIT_GNOME_AGENT",
 	"hypridle",
 	"hyprsunset",
-	"nm-applet",
+	-- "nm-applet",
 	"awww-daemon",
 	"clipse -listen",
 	"env QT_LOGGING_RULES='qt.qpa.wayland.textinput.warning=false;quickshell.wayland.screencopy.hyprland.warning=false' quickshell",
