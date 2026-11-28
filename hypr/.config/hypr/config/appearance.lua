@@ -3,10 +3,10 @@ hl.config({
 	general = {
 		gaps_in          = 3,
 		gaps_out         = 10,
-		border_size      = 0,
+		border_size      = 1,
 		col              = {
-			active_border   = "rgba(65,72,104,0.3)",
-			inactive_border = "rgba(65,72,104,0.1)",
+			active_border   = "rgba(65,72,104,0.5)",
+			inactive_border = "rgba(65,72,104,0.3)",
 		},
 		resize_on_border = true,
 		allow_tearing    = false,
