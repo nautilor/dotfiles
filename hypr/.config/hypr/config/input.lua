@@ -4,6 +4,7 @@ hl.config({
         kb_layout    = "us,it",
         kb_options   = "grp:win_space_toggle,ctrl:nocaps,fkeys:basic_13-24",
         follow_mouse = 2,
+        float_switch_override_focus = 0,
         sensitivity  = 0.5,
         touchpad = {
             natural_scroll = true,
