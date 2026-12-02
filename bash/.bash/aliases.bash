@@ -16,7 +16,7 @@ alias tree="ls --tree"
 
 # Git
 alias lg=lazygit
-alias note='mkdir -p ~/.notes && cd ~/.notes && nvim && cd -'
+alias note='mkdir -p ~/.notes && cd ~/.notes && nvim . && cd -'
 
 # cd
 alias ..='cd ..'
