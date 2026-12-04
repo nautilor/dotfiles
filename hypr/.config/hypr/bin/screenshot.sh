@@ -14,8 +14,10 @@ mkdir -p "$OUTPUT_DIR"
 hyprctl eval 'hl.config({ animations = { enabled = false } })'
 trap "hyprctl eval 'hl.config({ animations = { enabled = true } })'" EXIT
 
-if ! DXVK_FILTER_DEVICE_NAME="NVIDIA" hyprshot --freeze -m region -f "$filename" -o "$OUTPUT_DIR" -s; then
-	notify-send -i "error" "Screenshot Failed" "hyprshot did not complete successfully."
+export DXVK_FILTER_DEVICE_NAME="NVIDIA"
+screenshot=$(hyprshot --freeze -m region -f "$filename" -o "$OUTPUT_DIR" -s 2>&1)
+
+if [[ "$screenshot" =~ "cancelled" ]]; then
 	exit 1
 fi
 
