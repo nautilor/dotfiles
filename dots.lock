@@ -2,7 +2,7 @@
 "quickshell":
     remote: "github:nautilor/quickshell-notch"
     url: "https://github.com/nautilor/quickshell-notch.git"
-    commit: "1adcae07e56d8fbc0d7af216fe3fac9e68ea48d5"
+    commit: "3c5baec6f77b7ee2cf69b38db036e00ba300a4ed"
 "nvim":
     remote: "github:nautilor/nvim"
     url: "https://github.com/nautilor/nvim.git"
