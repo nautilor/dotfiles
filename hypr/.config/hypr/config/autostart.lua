@@ -13,7 +13,8 @@ local services        = {
 	"env QT_LOGGING_RULES='qt.qpa.wayland.textinput.warning=false;quickshell.wayland.screencopy.hyprland.warning=false' quickshell",
 	"wl-clip-persist --clipboard regular",
 	"~/.config/hypr/bin/xdg-portal-restart.sh",
-	"spotify",
+	-- "spotify",
+	"kitty --class ncspcpp ~/.local/cbin/ncspcpp"
 }
 
 hl.on("hyprland.start", function()
