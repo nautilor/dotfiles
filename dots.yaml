@@ -6,6 +6,8 @@ nvim:
 ideavim:
   remote: github:nautilor/ideavim
 # stow configs
+niri:
+  stow: true
 hypr:
   stow: true
 cbin:
