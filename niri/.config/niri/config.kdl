@@ -128,8 +128,11 @@ spawn-sh-at-startup "~/.config/niri/bin/update-reminder.sh"
 // ---------------------------------------------------------------- rules
 
 window-rule {
-    geometry-corner-radius 16
-    clip-to-geometry true
+	geometry-corner-radius 16
+	clip-to-geometry true
+	background-effect  {
+		blur true
+	}
 }
 
 // Floating dialogs, matched on title.
