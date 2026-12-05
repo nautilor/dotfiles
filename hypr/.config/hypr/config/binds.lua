@@ -104,9 +104,9 @@ bind("Print", run(bin .. "screenshot.sh"))
 bind(SHIFT .. " + R", run(bin .. "recorder.sh"))
 
 -------------------------------------------------------------------- media
-bind(SHIFT .. " + P", run("playerctl play-pause"))
-bind(SHIFT .. " + I", run("playerctl previous"))
-bind(SHIFT .. " + O", run("playerctl next"))
+bind(SHIFT .. " + P", run("playerctl -p spotify play-pause || playerctl -p ncspcpp play-pause"))
+bind(SHIFT .. " + I", run("playerctl -p spotify previous || playerctl -p ncspcpp previous"))
+bind(SHIFT .. " + O", run("playerctl -p spotify next || playerctl -p ncspcpp next"))
 
 local function volume(action) return function() audio.volume(action) end end
 local function brightness(action) return function() audio.brightness(action) end end
