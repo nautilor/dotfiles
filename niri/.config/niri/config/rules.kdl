@@ -78,3 +78,9 @@ window-rule {
     default-column-width { fixed 800; }
     default-window-height { fixed 500; }
 }
+
+// Blurred wallpaper (set by quickshell-notch) behind the overview.
+layer-rule {
+    match namespace="^awww-daemonoverview$"
+    place-within-backdrop true
+}
