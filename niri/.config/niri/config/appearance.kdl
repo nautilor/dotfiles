@@ -1,0 +1,41 @@
+// Look and feel: gaps, borders, shadows, rounding, blur, animations.
+
+layout {
+    gaps 6
+    struts {
+        left 4
+        right 4
+        top 4
+        bottom 4
+    }
+    focus-ring {
+        off
+    }
+    border {
+        width 1
+        active-color "#41486880"
+        inactive-color "#4148684d"
+    }
+    shadow {
+        on
+        softness 10
+        spread 0
+        color "#0000001a"
+    }
+}
+
+animations {
+    workspace-switch { duration-ms 400; curve "cubic-bezier" 0.25 1.0 0.5 1.0; }
+    window-open { duration-ms 400; curve "cubic-bezier" 0.25 1.0 0.5 1.0; }
+    window-close { duration-ms 400; curve "cubic-bezier" 0.25 1.0 0.5 1.0; }
+    horizontal-view-movement { duration-ms 400; curve "cubic-bezier" 0.25 1.0 0.5 1.0; }
+    window-movement { duration-ms 400; curve "cubic-bezier" 0.25 1.0 0.5 1.0; }
+}
+
+window-rule {
+	geometry-corner-radius 16
+	clip-to-geometry true
+	background-effect  {
+		blur true
+	}
+}

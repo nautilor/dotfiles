@@ -1,0 +1,46 @@
+// Monitors and the workspaces they own.
+
+// Externals sit below the laptop panel (1920x1200 logical).
+output "eDP-1" {
+    scale 2
+    position x=0 y=0
+}
+output "DP-1" {
+    mode "3840x2400@60.000"
+    scale 2
+    position x=0 y=1200
+}
+output "DP-2" {
+    mode "3840x2400@60.000"
+    scale 2
+    position x=0 y=1200
+}
+output "DP-3" {
+    mode "3840x2400@60.000"
+    scale 2
+    position x=0 y=1200
+}
+output "DP-9" {
+    mode "3840x2400@60.000"
+    scale 2
+    position x=0 y=1200
+}
+output "HDMI-A-1" {
+    scale 1
+    position x=0 y=1200
+}
+
+// 1-5 on the laptop panel, 6-10 on the external display.
+// Prefixed with "ws": the niri CLI reads bare numbers as indexes.
+workspace "ws1" { open-on-output "eDP-1"; }
+workspace "ws2" { open-on-output "eDP-1"; }
+workspace "ws3" { open-on-output "eDP-1"; }
+workspace "ws4" { open-on-output "eDP-1"; }
+workspace "ws5" { open-on-output "eDP-1"; }
+workspace "ws6" { open-on-output "DP-1"; }
+workspace "ws7" { open-on-output "DP-1"; }
+workspace "ws8" { open-on-output "DP-1"; }
+workspace "ws9" { open-on-output "DP-1"; }
+workspace "ws10" { open-on-output "DP-1"; }
+// Stand-in for Hyprland's special workspace.
+workspace "special" { open-on-output "eDP-1"; }

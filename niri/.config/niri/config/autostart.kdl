@@ -1,0 +1,11 @@
+// Programs launched with the session.
+
+spawn-sh-at-startup "$POLKIT_GNOME_AGENT"
+spawn-sh-at-startup "hypridle -c ~/.config/niri/hypridle.conf"
+spawn-at-startup "awww-daemon"
+spawn-at-startup "clipse" "-listen"
+spawn-sh-at-startup "env QT_LOGGING_RULES='qt.qpa.wayland.textinput.warning=false' quickshell"
+spawn-at-startup "wl-clip-persist" "--clipboard" "regular"
+spawn-sh-at-startup "kitty --class ncspcpp ~/.local/cbin/ncspcpp"
+spawn-sh-at-startup "~/.config/niri/bin/battery.sh"
+spawn-sh-at-startup "~/.config/niri/bin/update-reminder.sh"

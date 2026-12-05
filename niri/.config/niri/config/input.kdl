@@ -1,0 +1,20 @@
+// Keyboard, touchpad and mouse.
+
+input {
+    keyboard {
+        xkb {
+            layout "us,it"
+            options "grp:win_space_toggle,ctrl:nocaps,fkeys:basic_13-24"
+        }
+    }
+    touchpad {
+        tap
+        natural-scroll
+        scroll-factor 0.7
+        accel-speed 0.5
+    }
+    mouse {
+        accel-speed 0.5
+    }
+    disable-power-key-handling
+}

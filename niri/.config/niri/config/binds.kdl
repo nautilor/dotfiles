@@ -1,0 +1,116 @@
+// Keybindings.
+
+binds {
+    // overview
+    Mod+O repeat=false { toggle-overview; }
+
+    // windows
+    Mod+Shift+Q repeat=false { close-window; }
+    Mod+Ctrl+C { center-window; }
+    Mod+S { swap-window-right; }
+    Mod+F { maximize-column; }
+    Mod+Shift+F { fullscreen-window; }
+    Mod+C { spawn-sh "~/.config/niri/bin/float.sh"; }
+
+    // focus
+    Mod+H { focus-column-left; }
+    Mod+L { focus-column-right; }
+    Mod+J { focus-window-or-monitor-down; }
+    Mod+K { focus-window-or-monitor-up; }
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Down { focus-window-or-monitor-down; }
+    Mod+Up { focus-window-or-monitor-up; }
+
+    // move
+    Mod+Shift+H { move-column-left; }
+    Mod+Shift+L { move-column-right; }
+    Mod+Shift+J { move-window-down; }
+    Mod+Shift+K { move-window-up; }
+    Mod+Shift+Left { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Down { move-window-down; }
+    Mod+Shift+Up { move-window-up; }
+
+    // resize
+    Mod+Ctrl+H { set-column-width "-60"; }
+    Mod+Ctrl+L { set-column-width "+60"; }
+    Mod+Ctrl+J { set-window-height "+60"; }
+    Mod+Ctrl+K { set-window-height "-60"; }
+    Mod+Ctrl+Left { set-column-width "-60"; }
+    Mod+Ctrl+Right { set-column-width "+60"; }
+    Mod+Ctrl+Down { set-window-height "+60"; }
+    Mod+Ctrl+Up { set-window-height "-60"; }
+
+    // columns
+    Mod+Period { focus-column-right; }
+    Mod+Comma { focus-column-left; }
+    Mod+Shift+Period { move-column-right; }
+    Mod+Shift+Comma { move-column-left; }
+
+    // workspaces
+    Mod+1 { spawn-sh "~/.config/niri/bin/workspace.sh focus q"; }
+    Mod+Ctrl+1 { spawn-sh "~/.config/niri/bin/workspace.sh move q"; }
+    Mod+Q { spawn-sh "~/.config/niri/bin/workspace.sh focus q"; }
+    Mod+Ctrl+Q { spawn-sh "~/.config/niri/bin/workspace.sh move q"; }
+    Mod+2 { spawn-sh "~/.config/niri/bin/workspace.sh focus w"; }
+    Mod+Ctrl+2 { spawn-sh "~/.config/niri/bin/workspace.sh move w"; }
+    Mod+W { spawn-sh "~/.config/niri/bin/workspace.sh focus w"; }
+    Mod+Ctrl+W { spawn-sh "~/.config/niri/bin/workspace.sh move w"; }
+    Mod+3 { spawn-sh "~/.config/niri/bin/workspace.sh focus e"; }
+    Mod+Ctrl+3 { spawn-sh "~/.config/niri/bin/workspace.sh move e"; }
+    Mod+E { spawn-sh "~/.config/niri/bin/workspace.sh focus e"; }
+    Mod+Ctrl+E { spawn-sh "~/.config/niri/bin/workspace.sh move e"; }
+    Mod+4 { spawn-sh "~/.config/niri/bin/workspace.sh focus r"; }
+    Mod+Ctrl+4 { spawn-sh "~/.config/niri/bin/workspace.sh move r"; }
+    Mod+R { spawn-sh "~/.config/niri/bin/workspace.sh focus r"; }
+    Mod+Ctrl+R { spawn-sh "~/.config/niri/bin/workspace.sh move r"; }
+    Mod+5 { spawn-sh "~/.config/niri/bin/workspace.sh focus t"; }
+    Mod+Ctrl+5 { spawn-sh "~/.config/niri/bin/workspace.sh move t"; }
+    Mod+T { spawn-sh "~/.config/niri/bin/workspace.sh focus t"; }
+    Mod+Ctrl+T { spawn-sh "~/.config/niri/bin/workspace.sh move t"; }
+
+    // special workspace
+    Mod+P { spawn-sh "~/.config/niri/bin/special.sh"; }
+    Mod+Ctrl+P { move-window-to-workspace "special" focus=false; }
+
+    // monitors
+    Mod+BackSpace { focus-monitor-next; }
+    Mod+Ctrl+BackSpace { move-window-to-monitor-next; }
+
+    // programs
+    Mod+Return { spawn "kitty"; }
+    Mod+Shift+D { spawn "rofi" "-show" "run" "-theme" "application"; }
+    Mod+Shift+M { spawn "qs" "ipc" "call" "notch" "lock"; }
+    Mod+D { spawn-sh "~/.config/niri/bin/notch.sh launcher"; }
+    Mod+Shift+X { spawn-sh "~/.config/niri/bin/notch.sh power"; }
+    Mod+Ctrl+X { spawn-sh "~/.config/niri/bin/notch.sh power"; }
+    XF86PowerOff { spawn-sh "~/.config/niri/bin/notch.sh power"; }
+    Mod+V { spawn-sh "~/.config/niri/bin/notch.sh clipboard"; }
+    Mod+Shift+V { spawn-sh "clipse -clear-all && notify-send -i clipboard 'Clipboard Cleared' 'All clipboard history has been cleared.'"; }
+    Mod+Ctrl+D { spawn-sh "~/.config/niri/bin/utils-menu.sh"; }
+    Mod+Shift+E { quit; }
+
+    // utilities
+    Mod+Ctrl+M { spawn-sh "~/.config/niri/bin/caffeine.sh"; }
+    Mod+F4 { spawn-sh "~/.config/niri/bin/backlight.sh"; }
+    Mod+F11 { spawn-sh "~/.config/niri/bin/color-picker.sh"; }
+    Mod+Shift+S { screenshot; }
+    Print { screenshot; }
+    Mod+Shift+R { spawn-sh "~/.config/niri/bin/recorder.sh"; }
+
+    // media
+    Mod+Shift+P { spawn-sh "playerctl -p spotify play-pause || playerctl -p ncspcpp play-pause"; }
+    Mod+Shift+I { spawn-sh "playerctl -p spotify previous || playerctl -p ncspcpp previous"; }
+    Mod+Shift+O { spawn-sh "playerctl -p spotify next || playerctl -p ncspcpp next"; }
+
+    Mod+BracketLeft allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-; qs ipc --newest call osd volume"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-; qs ipc --newest call osd volume"; }
+    Mod+BracketRight allow-when-locked=true { spawn-sh "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+; qs ipc --newest call osd volume"; }
+    XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+; qs ipc --newest call osd volume"; }
+    XF86AudioMute allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle; qs ipc --newest call osd volume"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn-sh "brightnessctl set 5%- -q; qs ipc --newest call osd brightness"; }
+    XF86MonBrightnessUp allow-when-locked=true { spawn-sh "brightnessctl set 5%+ -q; qs ipc --newest call osd brightness"; }
+    XF86AudioMicMute allow-when-locked=true { spawn-sh "~/.config/niri/bin/mic-toggle.sh"; }
+    Mod+Ctrl+S { spawn-sh "~/.config/niri/bin/mic-toggle.sh"; }
+}

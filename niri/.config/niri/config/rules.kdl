@@ -1,0 +1,80 @@
+// Window rules. Later rules override earlier ones, so order matters.
+
+// Floating dialogs, matched on title.
+window-rule {
+    match title=r#"^(Open File|Select a File|Open Folder|Save As|Library|File Upload)"#
+    match title=r#"(wants to save|wants to open)$"#
+    match title="Welcome$"
+    match title="^illogical-impulse Settings$"
+    match title="Shell conflicts"
+    match app-id="com.nautilor.reminder"
+    match app-id=r#"^blueberry\.py$"#
+    match app-id="plasmawindowed"
+    match app-id="kcm_"
+    match app-id="bluedevilwizard$"
+    match app-id="askpass"
+    match app-id="ImageRoll$"
+    open-floating true
+}
+
+// Large floating views.
+window-rule {
+    match title="^Choose wallpaper"
+    match app-id="com.gabm.satty"
+    match app-id=r#"^org\.freedesktop\.impl\.portal\.desktop\.kde$"#
+    open-floating true
+    default-column-width { proportion 0.6; }
+    default-window-height { proportion 0.65; }
+}
+
+// Small floating tools.
+window-rule {
+    match app-id=r#"^(org\.pulseaudio\.)?pavucontrol$"#
+    match app-id="^nm-connection-editor$"
+    open-floating true
+    default-column-width { proportion 0.45; }
+    default-window-height { proportion 0.45; }
+}
+
+window-rule {
+    match app-id="utils$"
+    match title=r#"Select\swhat\sto\sshare$"#
+    open-floating true
+    default-column-width { fixed 800; }
+    default-window-height { fixed 450; }
+}
+
+window-rule {
+	match title=r#"^ncspcpp$"#
+	open-floating true
+	default-column-width { fixed 800; }
+	default-window-height { fixed 500; }
+}
+
+window-rule {
+    match app-id=r#"com\.danklinux\.dankcalendar$"#
+    open-floating true
+    default-column-width { fixed 1600; }
+    default-window-height { fixed 800; }
+}
+
+window-rule {
+    match app-id=r#"com\.danklinux\.dankcalendar$"# title="Event.*Dank Calendar|New event"
+    default-column-width { fixed 800; }
+    default-window-height { fixed 600; }
+}
+
+window-rule {
+    match app-id="^[sS]potify$"
+    open-on-workspace "special"
+    open-focused false
+}
+
+window-rule {
+    match app-id="^[nN]cspcpp$"
+    open-on-workspace "special"
+    open-focused false
+    open-floating true
+    default-column-width { fixed 800; }
+    default-window-height { fixed 500; }
+}
