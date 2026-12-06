@@ -38,4 +38,7 @@ window-rule {
 	background-effect  {
 		blur true
 	}
+	shadow {
+		color "#00000055"
+	}
 }
